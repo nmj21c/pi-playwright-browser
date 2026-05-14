@@ -1,0 +1,20 @@
+{
+  "name": "@jonghyun/pi-playwright-browser",
+  "private": false,
+  "version": "1.0.0",
+  "description": "Playwright browser automation extension for pi - runs Chromium in Microsoft Docker container in headless mode",
+  "type": "module",
+  "keywords": ["pi-package", "playwright", "browser-automation", "docker"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jonghyun/pi-playwright-browser"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "pi": {
+    "extensions": ["./index.ts"]
+  }
+}
